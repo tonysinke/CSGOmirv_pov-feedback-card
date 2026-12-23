@@ -1,0 +1,10 @@
+*.obj
+*.exp
+*.lib
+*.pdb
+*.log
+build/
+.vs/
+__pycache__/
+*.pyc
+myafx_povcard.log
