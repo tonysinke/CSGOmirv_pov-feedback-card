@@ -4,6 +4,12 @@ CS:GO Legacy（32 位 Legacy 1.38.x / `csgo_legacy`）下，用 **HLAE + `mirv_p
 
 > 单文件 C++、无外部依赖、x86 DLL，客户端侧注入。**DLL 自身不修改任何游戏文件**（不碰 VPK / `code.pbin` / loose 资源）；但**完整外观**需要配套的 `code.pbin` HUD 资源补丁，见 [docs/RESOURCE-PATCH.md](docs/RESOURCE-PATCH.md)。只装 DLL 也能出卡片，只是模糊背景、全屏压暗、400px 卡片宽度这些样式不会出现。
 
+## 下载
+
+不想自己编译：到 [Releases](https://github.com/tonysinke/CSGOmirv_pov-feedback-card/releases) 下最新一版 zip（`csgo-legacy-povcard-v3.20.zip`，约 140 KB），解压即得仓库完整内容——源码、已编译的 `myafx_povcard.dll`、ini 配置、文档、`code.pbin` 资源补丁、构建与校验脚本。仓库本体只放源码与文档，二进制包走 Release，不塞进仓库树。
+
+自己编译：见 [从源码构建](#从源码构建)，需要 VS2022 x86 工具链，`scripts\build.bat` 一键出 DLL。
+
 ## 状态
 
 | 项 | 值 |
