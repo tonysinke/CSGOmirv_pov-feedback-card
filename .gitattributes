@@ -1,0 +1,15 @@
+* text=auto
+
+*.cpp text eol=crlf
+*.h   text eol=crlf
+*.bat text eol=crlf
+*.ini text eol=crlf
+*.md  text eol=lf
+*.py  text eol=lf
+
+*.dll  binary
+*.obj  binary
+*.lib  binary
+*.exp  binary
+*.pdb  binary
+*.zip  binary
